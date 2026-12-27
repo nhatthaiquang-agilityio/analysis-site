@@ -27,6 +27,16 @@ sh scripts/vercel-login.sh
 sh scripts/vercel-deploy.sh
 ```
 
+### Automatic GitHub deployment
+
+The GitHub Actions workflow deploys to Vercel production on pushes to `main`. It can also be started manually from the repository's **Actions** tab.
+
+Add these repository actions secrets under **Settings → Secrets and variables → Actions** before running the workflow:
+
+- `VERCEL_TOKEN`: a Vercel access token
+- `VERCEL_ORG_ID`: the Vercel team or account ID for the linked project
+- `VERCEL_PROJECT_ID`: the linked Vercel project ID
+
 ### Copyable deployment prompt
 
 > Deploy Daymark to Vercel production using `sh scripts/vercel-deploy.sh`. If Vercel authentication is missing, ask me to run `sh scripts/vercel-login.sh` and wait for confirmation. Do not request or expose credentials. Report the production URL only after the deployment succeeds; otherwise, explain the error.
