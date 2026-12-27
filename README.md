@@ -1,0 +1,35 @@
+# Daymark
+
+A calm, responsive productivity dashboard for organizing daily tasks and quick notes. Daymark is a dependency-free static app; tasks and notes are saved in the browser with local storage.
+
+## Run locally
+
+Serve the `public` directory with any static web server:
+
+```sh
+python3 -m http.server 8000 --directory public
+```
+
+## Build for Vercel locally
+
+The Vercel CLI dependency requires Node.js 22 or newer. Authenticate and link this directory to a Vercel project, then run:
+
+```sh
+sh scripts/vercel-build.sh
+```
+
+## Deploy to Vercel
+
+The project is configured to serve the `public` directory. Authenticate once with Vercel, then deploy:
+
+```sh
+sh scripts/vercel-login.sh
+sh scripts/vercel-deploy.sh
+```
+
+### Copyable deployment prompt
+
+> Deploy Daymark to Vercel production using `sh scripts/vercel-deploy.sh`. If Vercel authentication is missing, ask me to run `sh scripts/vercel-login.sh` and wait for confirmation. Do not request or expose credentials. Report the production URL only after the deployment succeeds; otherwise, explain the error.
+
+### Vercel App
+![Dashboard](./images/dashboard.png)
