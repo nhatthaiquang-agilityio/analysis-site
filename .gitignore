@@ -5,6 +5,10 @@
 node_modules/
 dist/
 __pycache__/
+artifacts/
+playwright-report/
+playwright-results.json
+playwright-results.xml
 
 # OS & editor files
 .DS_Store
