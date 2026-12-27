@@ -6,5 +6,5 @@ if ! command -v npx >/dev/null 2>&1; then
   exit 1
 fi
 
-npx --yes vercel@32.6.1 login
-npx --yes vercel@32.6.1 whoami
+npx --yes vercel@69.10.0 login
+npx --yes vercel@69.10.0 whoami
