@@ -31,7 +31,9 @@ sh scripts/vercel-deploy.sh
 
 The CI workflow runs dependency installation and Playwright end-to-end tests on pushes and pull requests.
 
-The CD workflow deploys to Vercel production after the CI workflow passes on `main`. It can also be started manually from the repository's **Actions** tab.
+The CD workflow deploys to Vercel production after the CI workflow passes on `main`, and requires approval through the `production` GitHub Environment. It can also be started manually from the repository's **Actions** tab.
+
+Configure the `production` environment under **Settings → Environments** and add required reviewers to enable the approval gate. Without required reviewers configured, the job will not pause for approval.
 
 Add these repository actions secrets under **Settings → Secrets and variables → Actions** before running the workflow:
 
