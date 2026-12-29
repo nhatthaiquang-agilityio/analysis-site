@@ -10,9 +10,9 @@ module.exports = defineConfig({
     baseURL: "http://127.0.0.1:4173",
     headless: true,
     trace: "retain-on-failure",
-    launchOptions: {
-      executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-    },
+    launchOptions: process.platform === "darwin"
+      ? { executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" }
+      : undefined,
   },
   webServer: {
     command: "python3 -m http.server 4173 --directory public",

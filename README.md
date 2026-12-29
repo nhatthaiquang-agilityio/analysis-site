@@ -29,7 +29,9 @@ sh scripts/vercel-deploy.sh
 
 ### Automatic GitHub deployment
 
-The GitHub Actions workflow deploys to Vercel production on pushes to `main`. It can also be started manually from the repository's **Actions** tab.
+The CI workflow runs dependency installation and Playwright end-to-end tests on pushes and pull requests.
+
+The CD workflow deploys to Vercel production after the CI workflow passes on `main`. It can also be started manually from the repository's **Actions** tab.
 
 Add these repository actions secrets under **Settings → Secrets and variables → Actions** before running the workflow:
 
